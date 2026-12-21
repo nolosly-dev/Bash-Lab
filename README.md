@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> This repository was made as a fun little documentation for a journey. while it's not a tutorial, feel free to take any ideas, concepts or even methods from this repository, and I hope it will an inspiration for many who are just starting like me! for better understanding, I would advice checking the [Story](./My-Story), enjoy!
+> This repository was made as a fun little documentation for a journey. while it's not a tutorial, feel free to take any ideas, concepts or even methods from this repository, and I hope it will an inspiration for many who are just starting like me! for better understanding, I would advice checking the [Story](./My-Story.md), enjoy!
 
 ## What is the purpose of this repository?
 
